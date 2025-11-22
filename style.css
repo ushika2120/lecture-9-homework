@@ -1,0 +1,270 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+@font-face {
+  font-family: "poppins";
+  src: url(./Poppins-Regular.ttf);
+}
+body {
+  height: 100vh;
+  background-color: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "poppins";
+}
+.main_conteiner {
+  width: 1440px;
+  height: 922px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.header {
+  width: 540px;
+  height: 168px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: 80px;
+}
+.title_text {
+  width: 444px;
+  height: 102px;
+}
+.thin_text {
+  width: 445px;
+  height: 54px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+h2 {
+  font-weight: 275;
+  font-size: 34.5px;
+  color: #4d4f62;
+}
+.thik_text {
+  width: 441px;
+  height: 54px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+h1 {
+  font-weight: 600;
+  font-size: 36px;
+  color: #4d4f62;
+}
+.small_text {
+  width: 540px;
+  height: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+p {
+  font-weight: 400;
+  font-size: 15px;
+  color: #4d4f627f;
+}
+.conteiner {
+  width: 1110px;
+  height: 530px;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 64px;
+  margin-bottom: 80px;
+}
+.box1 {
+  width: 350px;
+  height: 530px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.supervisor_box {
+  width: 350px;
+  height: 250px;
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+    rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+  padding: 32px;
+  position: relative;
+  cursor: pointer;
+}
+.supervisor_box:hover {
+  border: 6px solid #44d3d2;
+}
+.supervisor_box:active {
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.supervisor_box::after {
+  content: "";
+  width: 340px;
+  height: 4px;
+  background-color: #44d3d2;
+  border-radius: 16px;
+  display: inline-block;
+  position: absolute;
+  left: 0.1px;
+  top: 0.1px;
+}
+h3 {
+  font-weight: 600;
+  font-size: 20px;
+  color: #4d4f62;
+}
+span {
+  font-weight: 400;
+  font-size: 13px;
+  color: #4d4f627f;
+}
+.icon_box1 {
+  width: 64px;
+  height: 64px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+}
+.box2 {
+  width: 350px;
+  height: 530px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.team_box {
+  width: 350px;
+  height: 250px;
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+    rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+  padding: 32px;
+  position: relative;
+  cursor: pointer;
+}
+.team_box:hover {
+  border: 6px solid #ea5454;
+}
+.team_box:active {
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.team_box::after {
+  content: "";
+  width: 340px;
+  height: 4px;
+  background-color: #ea5454;
+  border-radius: 16px;
+  display: inline-block;
+  position: absolute;
+  left: 0.1px;
+  top: 0.1px;
+}
+.icon_box2 {
+  width: 64px;
+  height: 64px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+}
+.karma_box {
+  width: 350px;
+  height: 250px;
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+    rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+  padding: 32px;
+  position: relative;
+  cursor: pointer;
+}
+.karma_box:hover {
+  border: 6px solid #fcae4a;
+}
+.karma_box:active {
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.karma_box::after {
+  content: "";
+  width: 340px;
+  height: 4px;
+  background-color: #fcae4a;
+  border-radius: 16px;
+  display: inline-block;
+  position: absolute;
+  left: 0.1px;
+  top: 0.1px;
+}
+
+.icon_box3 {
+  width: 64px;
+  height: 64px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+}
+.box3 {
+  width: 350px;
+  height: 530px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.calculator_box {
+  width: 350px;
+  height: 250px;
+  border-radius: 16px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 20px 25px -5px,
+    rgba(0, 0, 0, 0.04) 0px 10px 10px -5px;
+  padding: 32px;
+  position: relative;
+  cursor: pointer;
+}
+.calculator_box:hover {
+  border: 6px solid #549ef2;
+}
+.calculator_box:active {
+  box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px,
+    rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px,
+    rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+}
+.calculator_box::after {
+  content: "";
+  width: 340px;
+  height: 4px;
+  background-color: #549ef2;
+  border-radius: 16px;
+  display: inline-block;
+  position: absolute;
+  left: 0.1px;
+  top: 0.1px;
+}
+
+.icon_box4 {
+  width: 64px;
+  height: 64px;
+  position: absolute;
+  right: 32px;
+  bottom: 32px;
+}
